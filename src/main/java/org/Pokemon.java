@@ -1,9 +1,14 @@
 package org;
 
+import org.springframework.data.annotation.Id;
+import org.springframework.data.mongodb.core.mapping.Document;
+
 import java.util.List;
 
+@Document(collection = "Pokemon")
 public class Pokemon {
 
+    @Id
     private String id;
     private String nome;
     private List<String> tipo;
